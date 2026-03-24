@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cabresto Orizaba | Asador y Cortes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-zinc-900 text-zinc-100 font-sans antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-zinc-900/90 backdrop-blur border-b border-zinc-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0 font-bold text-2xl text-amber-500 tracking-wider uppercase">
+                    Cabresto
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#inicio" class="hover:text-amber-500 px-3 py-2 rounded-md text-sm font-medium transition-colors">Inicio</a>
+                        <a href="#menu" class="hover:text-amber-500 px-3 py-2 rounded-md text-sm font-medium transition-colors">Menú</a>
+                        <a href="#reservas" class="hover:text-amber-500 px-3 py-2 rounded-md text-sm font-medium transition-colors">Reservas</a>
+                    </div>
+                </div>
+                <div>
+                    <a href="#reservas" class="bg-amber-600 hover:bg-amber-700 text-white px-4 py-2 rounded-md text-sm font-bold transition-colors">Reservar Mesa</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div id="inicio" class="hero-bg h-screen flex items-center justify-center">
+        <div class="text-center px-4">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 tracking-tight text-white">El Arte del <span class="text-amber-500">Fuego</span></h1>
+            <p class="text-xl md:text-2xl mb-10 text-zinc-300 max-w-2xl mx-auto">Cortes premium, brasas perfectas y la mejor experiencia gastronómica en el corazón de Orizaba, Veracruz.</p>
+            <div class="space-x-4">
+                <a href="#menu" class="bg-transparent border-2 border-amber-500 text-amber-500 hover:bg-amber-500 hover:text-white font-bold py-3 px-8 rounded-md transition-all">Ver Menú</a>
+                <a href="#reservas" class="bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 px-8 rounded-md transition-all">Reservar Ahora</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features / Menu Highlights -->
+    <div id="menu" class="py-20 bg-zinc-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Nuestra Especialidad</h2>
+                <div class="w-24 h-1 bg-amber-500 mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Item 1 -->
+                <div class="bg-zinc-800 rounded-lg overflow-hidden shadow-lg hover:shadow-amber-500/20 transition-all group">
+                    <img src="https://images.unsplash.com/photo-1558030006-450675393462?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Tomahawk" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="p-6">
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="text-xl font-bold text-amber-500">Tomahawk Premium</h3>
+                            <span class="font-bold text-zinc-300">$850</span>
+                        </div>
+                        <p class="text-zinc-400 text-sm">Corte grueso con hueso, sellado a la leña y bañado en mantequilla de ajo. Ideal para compartir.</p>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="bg-zinc-800 rounded-lg overflow-hidden shadow-lg hover:shadow-amber-500/20 transition-all group">
+                    <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Ribeye" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="p-6">
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="text-xl font-bold text-amber-500">Ribeye Añejado</h3>
+                            <span class="font-bold text-zinc-300">$620</span>
+                        </div>
+                        <p class="text-zinc-400 text-sm">400g de Ribeye añejado por 21 días, jugoso y con un marmoleo excepcional.</p>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="bg-zinc-800 rounded-lg overflow-hidden shadow-lg hover:shadow-amber-500/20 transition-all group">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Picaña" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="p-6">
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="text-xl font-bold text-amber-500">Picaña al Carbón</h3>
+                            <span class="font-bold text-zinc-300">$480</span>
+                        </div>
+                        <p class="text-zinc-400 text-sm">Corte tradicional brasileño, asado lentamente para mantener su capa de sabor intacta.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#" class="text-amber-500 hover:text-amber-400 font-medium inline-flex items-center">
+                    Ver Menú Digital Completo
+                    <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reservation / Contact -->
+    <div id="reservas" class="py-20 bg-zinc-950 border-t border-zinc-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-zinc-900 rounded-2xl p-8 md:p-12 border border-zinc-800 shadow-2xl">
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl font-bold text-white mb-2">Reserva tu Mesa</h2>
+                    <p class="text-zinc-400">Asegura tu lugar este fin de semana. Confirmación inmediata vía WhatsApp.</p>
+                </div>
+                
+                <form class="space-y-6" onsubmit="event.preventDefault(); alert('¡Boom! 🐳 Simulación de envío... Esto mandaría el mensaje directo al WhatsApp del restaurante.');">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-zinc-400 mb-2">Nombre completo</label>
+                            <input type="text" class="w-full bg-zinc-800 border border-zinc-700 rounded-md py-3 px-4 text-white focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent" placeholder="Ej. Jorge Domínguez">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-zinc-400 mb-2">Teléfono</label>
+                            <input type="tel" class="w-full bg-zinc-800 border border-zinc-700 rounded-md py-3 px-4 text-white focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent" placeholder="272 123 4567">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-zinc-400 mb-2">Fecha</label>
+                            <input type="date" class="w-full bg-zinc-800 border border-zinc-700 rounded-md py-3 px-4 text-white focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-zinc-400 mb-2">Personas</label>
+                            <select class="w-full bg-zinc-800 border border-zinc-700 rounded-md py-3 px-4 text-white focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent">
+                                <option>2 Personas</option>
+                                <option>3-4 Personas</option>
+                                <option>5-8 Personas</option>
+                                <option>Mesa grande (+8)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-4 rounded-md transition-colors flex items-center justify-center">
+                        <i class="fab fa-whatsapp text-xl mr-2"></i> Solicitar Reserva
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12 border-t border-zinc-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-6 md:mb-0 text-center md:text-left">
+                <div class="font-bold text-2xl text-amber-500 tracking-wider uppercase mb-2">Cabresto</div>
+                <p class="text-zinc-500 text-sm">Orizaba, Veracruz. Pueblo Mágico.</p>
+            </div>
+            <div class="flex space-x-6 text-zinc-400">
+                <a href="#" class="hover:text-amber-500 transition-colors"><i class="fab fa-facebook text-2xl"></i></a>
+                <a href="#" class="hover:text-amber-500 transition-colors"><i class="fab fa-instagram text-2xl"></i></a>
+                <a href="#" class="hover:text-amber-500 transition-colors"><i class="fas fa-map-marker-alt text-2xl"></i></a>
+            </div>
+        </div>
+        <div class="text-center mt-8 text-zinc-600 text-xs">
+            <p>&copy; 2026 Cabresto Orizaba. Demo técnico. | Creado por George 🐳 & Jorge D.</p>
+        </div>
+    </footer>
+</body>
+</html>
